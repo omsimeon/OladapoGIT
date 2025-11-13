@@ -1,0 +1,53 @@
+name: metagenomics
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  # Quality control
+  - fastqc=0.12.1
+  - multiqc=1.19
+  - fastp=0.23.4
+  - trimmomatic=0.39
+
+  # Taxonomic classification
+  - kraken2=2.1.3
+  - bracken=2.9
+  - metaphlan=4.0.6
+
+  # General utilities
+  - parallel=20231122
+  - pigz=2.8
+
+  # Python and packages
+  - python=3.11
+  - pandas=2.2.0
+  - numpy=1.26.3
+  - matplotlib=3.8.2
+  - seaborn=0.13.2
+  - scipy=1.12.0
+  - biopython=1.83
+  - jupyter=1.0.0
+  - ipython=8.20.0
+  - plotly=5.18.0
+
+  # R and packages
+  - r-base=4.3.2
+  - r-tidyverse=2.0.0
+  - r-ggplot2=3.4.4
+  - r-vegan=2.6_4
+  - r-ape=5.7_1
+  - r-pheatmap=1.0.12
+  - r-rcolorbrewer=1.1_3
+  - bioconductor-phyloseq=1.46.0
+  - bioconductor-deseq2=1.42.0
+
+  # Additional tools
+  - samtools=1.19
+  - bedtools=2.31.1
+
+  # Pip packages
+  - pip
+  - pip:
+    - krona==2.8.1
+    - ete3==3.1.3

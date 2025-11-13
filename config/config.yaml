@@ -1,0 +1,56 @@
+# Configuration file for metagenomic analysis pipeline
+
+# Project paths
+project_dir: "/home/user/OladapoGIT"
+data_dir: "data"
+results_dir: "results"
+
+# Sample information
+sample_manifest: "sample_manifest.csv"
+
+# Database paths (update these based on your setup)
+databases:
+  kraken2_db: "/path/to/kraken2_db"  # Update this path
+  metaphlan_db: "/path/to/metaphlan_db"  # Update this path
+
+# Quality control parameters
+qc:
+  min_length: 50
+  min_quality: 20
+  threads: 8
+  adapter_file: "adapters.fa"
+
+# Taxonomic classification parameters
+taxonomy:
+  kraken2:
+    confidence: 0.1
+    min_hit_groups: 2
+  bracken:
+    read_length: 150  # Adjust based on your sequencing
+    level: "S"  # Species level
+    threshold: 10
+
+# Diversity analysis parameters
+diversity:
+  min_reads: 1000  # Minimum reads per sample
+  rarefaction_depth: 10000  # Adjust based on your data
+  alpha_metrics:
+    - "Shannon"
+    - "Simpson"
+    - "Chao1"
+    - "observed"
+  beta_metrics:
+    - "bray"
+    - "jaccard"
+
+# Statistical parameters
+statistics:
+  permanova_permutations: 999
+  alpha: 0.05
+
+# Visualization parameters
+visualization:
+  top_taxa: 20  # Number of top taxa to show
+  color_palette: "Set2"
+  figure_format: "pdf"
+  dpi: 300

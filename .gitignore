@@ -1,0 +1,38 @@
+# Raw sequencing data
+data/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.fasta
+*.fa
+
+# Large reference databases
+databases/
+*.k2d
+
+# Intermediate files
+*.sam
+*.bam
+*.bai
+
+# Results that are too large
+results/raw_outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+
+# R
+.Rhistory
+.RData
+.Rproj.user
+
+# OS
+.DS_Store
+Thumbs.db
+welcome-to-docker

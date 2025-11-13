@@ -1,0 +1,22 @@
+# Python requirements for metagenomic analysis
+# Install with: pip install -r requirements.txt
+
+# Core scientific computing
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+biopython>=1.81
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Interactive analysis
+jupyter>=1.0.0
+ipython>=8.0.0
+notebook>=7.0.0
+
+# Additional utilities
+pyyaml>=6.0
+tqdm>=4.65.0
